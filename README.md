@@ -13,7 +13,7 @@ A robust Laravel-based shopping cart system featuring real-time inventory tracki
 
 ## 🛠️ Tech Stack
 
-- **Backend**: Laravel 11
+- **Backend**: Laravel 12
 - **Frontend**: React (Inertia.js)
 - **Styling**: Tailwind CSS
 - **Database**: MySQL
